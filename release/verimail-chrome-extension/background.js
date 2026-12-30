@@ -5,7 +5,7 @@
  * - Does not persist complete email bodies.
  */
 
-const API_BASE = "https://api.verimail.app";
+const API_BASE = "https://verimail-7yod.onrender.com";
 const POLL_INTERVAL_MS = 1000;
 const MAX_POLL_ATTEMPTS = 3;
 const REQUEST_TIMEOUT_MS = 10000;
