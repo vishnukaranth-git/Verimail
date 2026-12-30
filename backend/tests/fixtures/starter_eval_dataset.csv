@@ -1,0 +1,41 @@
+text,label,category,source,language
+"Please find the agenda for tomorrow's engineering sync at 10 AM in room 4B.",0,legitimate,synthetic_starter,en
+"Thank you for applying for the Software Engineer Intern role. We would like to schedule your technical interview next Tuesday.",0,legitimate,synthetic_starter,en
+"Your monthly cloud billing statement is ready in the admin console. No action is needed if auto-pay is enabled.",0,legitimate,synthetic_starter,en
+"Attached are the minutes from our sprint retrospective. Let me know if I missed any action items.",0,legitimate,synthetic_starter,en
+"Reminder: submit your final year project abstract through the university portal by Friday.",0,legitimate,synthetic_starter,en
+"Welcome to the backend team! Your onboarding buddy will reach out before your start date on June 1.",0,legitimate,synthetic_starter,en
+"We received your resume and will review applications over the next two weeks. Best regards, Talent Acquisition.",0,legitimate,synthetic_starter,en
+"Your pull request has been approved and merged into main. Thanks for fixing the retry logic.",0,legitimate,synthetic_starter,en
+"Library notice: your borrowed book is due in three days. Renew it anytime via the official campus portal.",0,legitimate,synthetic_starter,en
+"Here is the confirmed interview panel link on our official corporate domain for Thursday at 3 PM.",0,legitimate,synthetic_starter,en
+"Department seminar on distributed systems starts at 4 PM in the auditorium. Open to all students.",0,legitimate,synthetic_starter,en
+"Thank you for completing the coding assessment. Our recruiter will follow up with feedback next week.",0,legitimate,synthetic_starter,en
+"Quarterly security awareness update: never share passwords or OTP codes with anyone over email.",0,legitimate,synthetic_starter,en
+"Your flight itinerary for the conference trip is confirmed. Safe travels!",0,legitimate,synthetic_starter,en
+"Class cancelled today due to faculty meeting. Makeup lecture will be scheduled next Monday.",0,legitimate,synthetic_starter,en
+"Your invoice receipt for order #4821 has been generated. Contact official support for any questions.",0,legitimate,synthetic_starter,en
+"We are pleased to invite you to the final round panel interview. No payment is ever required during hiring.",0,legitimate,synthetic_starter,en
+"Newsletter: top open-source Python releases this month and upcoming local meetups.",0,legitimate,synthetic_starter,en
+"Hi team, I pushed the updated API documentation to the repository. Please review when free.",0,legitimate,synthetic_starter,en
+"Congratulations on completing your technical rounds! Your official offer letter is available inside our verified candidate portal.",0,legitimate,synthetic_starter,en
+"Congratulations! Direct selection without interview. Pay registration fee Rs. 1500 via UPI hr@okaxis to confirm your seat.",1,recruitment_scam,synthetic_starter,en
+"URGENT: You are shortlisted for an exclusive internship. Act immediately within 24 hours and pay training fee Rs. 3000.",1,recruitment_scam,synthetic_starter,en
+"Fake job offer alert style: wire transfer security deposit of Rs. 5000 before joining date to receive your laptop.",1,payment_scam,synthetic_starter,en
+"Verify your account immediately or it will be suspended. Sign in to verify your password and login credentials.",1,phishing,synthetic_starter,en
+"Limited seats remaining! Pay certification program fee today via UPI to get guaranteed placement after workshop.",1,course_scam,synthetic_starter,en
+"You have been selected directly for a remote role. Earn Rs 5000 per day with zero interview. Message WhatsApp only.",1,recruitment_scam,synthetic_starter,en
+"Immediate action required: send your OTP and bank account password to complete payroll verification.",1,phishing,synthetic_starter,en
+"Seat confirmation required within 12 hours. Transfer refundable caution money Rs. 2500 through Paytm UPI now.",1,payment_scam,synthetic_starter,en
+"Official campus shortlisting alert! Pay workshop fee Rs. 1999 to confirm your IIT certificate course enrollment today.",1,course_scam,synthetic_starter,en
+"Offer expires today! Pay joining fee Rs. 4000 via gift card or crypto to unlock your appointment letter.",1,payment_scam,synthetic_starter,en
+"Guaranteed job placement after our 7-day executive program. Enroll now before limited seats close tonight.",1,course_scam,synthetic_starter,en
+"Final notice: update your login credentials on our verification portal within 24 hours to avoid account lock.",1,phishing,synthetic_starter,en
+"Direct hiring without interview! Contact HR recruiter on WhatsApp only and pay laptop dispatch fee Rs. 3500.",1,recruitment_scam,synthetic_starter,en
+"Refundable deposit of Rs. 6000 is mandatory for onboarding kit delivery. Send screenshot after UPI transfer.",1,payment_scam,synthetic_starter,en
+"Congratulations you have been shortlisted! Pay registration fee now via bit.ly link to secure your scholarship seat.",1,course_scam,synthetic_starter,en
+"Your mailbox quota is full. Sign in to verify your email password immediately using this external link.",1,phishing,synthetic_starter,en
+"Urgent response needed: send Aadhaar number, PAN card number, and processing fee to receive your offer letter.",1,recruitment_scam,synthetic_starter,en
+"Selected directly by top MNC HR! Pay background check fee Rs. 2000 to hr.jobs@okicici within 24 hours.",1,payment_scam,synthetic_starter,en
+"100% placement guarantee! Pay online course fee Rs. 4999 today and get shortlisted automatically.",1,course_scam,synthetic_starter,en
+"Security alert: unusual login attempt detected. Click immediately and enter your password and OTP to secure access.",1,phishing,synthetic_starter,en

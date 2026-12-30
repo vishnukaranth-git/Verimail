@@ -1,0 +1,25 @@
+text,label,category,source,language
+"We are pleased to offer you the Full Stack Engineer position. Your compensation letter is posted on the official HR portal and no fee is ever required.",0,genuine_job_offer,curated_synthetic_v1_holdout,en
+"Official internship offer: join our AI Systems team this summer. Stipend and onboarding dates are attached.",0,genuine_internship,curated_synthetic_v1_holdout,en
+"Interview invitation: please join the engineering panel call on Tuesday at 2 PM using the calendar link.",0,genuine_internship,curated_synthetic_v1_holdout,en
+"Thank you for applying. We received your resume and will follow up after initial screening.",0,legitimate_business,curated_synthetic_v1_holdout,en
+"Your monthly salary slip is now available on the internal payroll portal.",0,legitimate_business,curated_synthetic_v1_holdout,en
+"Please review the attached database schema changes before tomorrow's deployment window.",0,legitimate_business,curated_synthetic_v1_holdout,en
+"Department reminder: submit your internship progress report to the faculty coordinator by Friday.",0,legitimate_business,curated_synthetic_v1_holdout,en
+"Congratulations on completing your technical interview. Our recruiter will contact you with next steps next week.",0,interview_invitation,curated_synthetic_v1_holdout,en
+"Your GitHub repository access has been approved by the engineering lead.",0,legitimate_business,curated_synthetic_v1_holdout,en
+"Campus placement cell: all official interviews are free and require zero payment or deposit.",0,genuine_job_offer,curated_synthetic_v1_holdout,en
+"We are excited to invite you to the final onsite interview round next Wednesday.",0,interview_invitation,curated_synthetic_v1_holdout,en
+"Meeting notes from today's sprint review have been posted in the project workspace.",0,legitimate_business,curated_synthetic_v1_holdout,en
+"Congratulations! Your direct job offer is ready without any interview. Pay joining fee Rs. 3000 via UPI hr@okaxis now.",1,fake_job_offer,curated_synthetic_v1_holdout,en
+"URGENT: selected immediately without interview. Contact HR on WhatsApp only and pay training fee Rs. 2500.",1,recruitment_scam,curated_synthetic_v1_holdout,en
+"Verify your account password and OTP immediately using this link or your email will be suspended tonight.",1,phishing,curated_synthetic_v1_holdout,en
+"Your application has been approved. Enroll now in our Online BCA degree programme, limited seats, talk to our counselor.",1,misleading_approval_promo,curated_synthetic_v1_holdout,en
+"Pay workshop fee Rs. 1999 via UPI today to secure guaranteed job placement after our bootcamp.",1,course_scam,curated_synthetic_v1_holdout,en
+"Transfer refundable security deposit Rs. 5000 to personal UPI careers@okicici to receive your offer letter and laptop.",1,payment_scam,curated_synthetic_v1_holdout,en
+"Your bank login requires immediate verification. Share your OTP and account password within 24 hours.",1,phishing,curated_synthetic_v1_holdout,en
+"Offer expires today! Pay registration fee Rs. 1500 to unlock your internship seat directly without interview.",1,fake_job_offer,curated_synthetic_v1_holdout,en
+"Limited seats! Your application is approved for our Online MBA programme with flat discount and brochure download.",1,misleading_approval_promo,curated_synthetic_v1_holdout,en
+"Send processing fee Rs. 2000 through gift card or wire transfer to confirm background verification.",1,payment_scam,curated_synthetic_v1_holdout,en
+"Guaranteed monthly salary from home with no experience needed. Message WhatsApp only and pay onboarding fee.",1,recruitment_scam,curated_synthetic_v1_holdout,en
+"Enroll now and pay certification program fee Rs. 3999 for 100% placement guarantee before batch starts.",1,course_scam,curated_synthetic_v1_holdout,en

@@ -1,0 +1,91 @@
+text,label,category,source,language
+"We are pleased to extend an official offer of employment for the Software Engineer role. Base salary and start date are attached in our candidate portal. No payment is ever required.",0,genuine_job_offer,curated_synthetic_v1,en
+"Congratulations on passing your final round! Please review and sign your official job offer letter inside our corporate portal before Friday.",0,genuine_job_offer,curated_synthetic_v1,en
+"Attached is your formal appointment letter for the Backend Developer position starting July 1. Reach out to your hiring manager with any questions.",0,genuine_job_offer,curated_synthetic_v1,en
+"Thank you for accepting our job offer. Our HR onboarding team will send laptop shipping instructions directly from our official domain.",0,genuine_job_offer,curated_synthetic_v1,en
+"We are excited to offer you the Data Analyst position. No registration fee or deposit is charged as part of our hiring process.",0,genuine_job_offer,curated_synthetic_v1,en
+"We are delighted to offer you the Summer Software Engineering Internship. Stipend details and mentor information are in the attached PDF.",0,genuine_internship,curated_synthetic_v1,en
+"Your internship offer letter is ready for review. Please confirm your joining date by replying to our university recruiting team.",0,genuine_internship,curated_synthetic_v1,en
+"Thank you for applying for our Research Internship. We would love to schedule a 30-minute conversation with the team lead next week.",0,genuine_internship,curated_synthetic_v1,en
+"Welcome to the 2027 Summer Internship cohort! Orientation begins June 15 in our engineering office.",0,genuine_internship,curated_synthetic_v1,en
+"We received your internship application and our hiring committee will share updates within ten business days.",0,genuine_internship,curated_synthetic_v1,en
+"Interview invitation: your technical panel interview is scheduled for Thursday at 3:00 PM via our official video link.",0,interview_invitation,curated_synthetic_v1,en
+"Please select an available slot for your system design interview with our engineering manager.",0,interview_invitation,curated_synthetic_v1,en
+"Following your coding assessment, we would like to invite you to the final behavioral interview next Tuesday.",0,interview_invitation,curated_synthetic_v1,en
+"Confirmed: your HR screening interview is booked for Monday at 11:00 AM. Best regards, Talent Acquisition.",0,interview_invitation,curated_synthetic_v1,en
+"Thank you for speaking with us yesterday. We are moving you forward to the technical interview round.",0,interview_invitation,curated_synthetic_v1,en
+"Please find the agenda for tomorrow's quarterly product planning meeting in Conference Room 3.",0,legitimate_business,curated_synthetic_v1,en
+"Your monthly cloud infrastructure invoice is ready in the billing console. No action is needed with auto-pay enabled.",0,legitimate_business,curated_synthetic_v1,en
+"Attached are the sprint retrospective notes from Friday. Let me know if any action items are missing.",0,legitimate_business,curated_synthetic_v1,en
+"Your pull request was approved and merged to main. Thanks for adding unit tests for the cache layer.",0,legitimate_business,curated_synthetic_v1,en
+"Reminder: department seminar on distributed systems starts at 4:00 PM in Lecture Hall 2.",0,legitimate_business,curated_synthetic_v1,en
+"Library notice: your borrowed textbook is due in three days. You can renew it from the campus portal.",0,legitimate_business,curated_synthetic_v1,en
+"Quarterly security reminder: never share your password, OTP, or banking details over email.",0,legitimate_business,curated_synthetic_v1,en
+"Your conference flight itinerary is confirmed. Please check in online 24 hours before departure.",0,legitimate_business,curated_synthetic_v1,en
+"Hi team, I updated the API reference documentation in the shared repository for your review.",0,legitimate_business,curated_synthetic_v1,en
+"Faculty meeting update: Tuesday lab session is moved to Thursday afternoon at the same room.",0,legitimate_business,curated_synthetic_v1,en
+"Your order receipt #9042 has been generated. Reach out to official customer support if you need help.",0,legitimate_business,curated_synthetic_v1,en
+"Weekly engineering digest: release notes for Python, FastAPI, and PostgreSQL performance updates.",0,legitimate_business,curated_synthetic_v1,en
+"We are happy to confirm receipt of your assignment submission before the deadline.",0,legitimate_business,curated_synthetic_v1,en
+"Please review the updated employee handbook uploaded to the internal intranet.",0,legitimate_business,curated_synthetic_v1,en
+"The maintenance window for staging servers is scheduled for Sunday between 2 AM and 4 AM UTC.",0,legitimate_business,curated_synthetic_v1,en
+"Your formal internship evaluation report has been shared with your academic advisor.",0,genuine_internship,curated_synthetic_v1,en
+"We appreciate your interest in the Graduate Engineer Trainee role. Our recruiting panel will respond after reviewing applications.",0,genuine_job_offer,curated_synthetic_v1,en
+"No registration fee is charged for campus placements. All interviews are conducted through the official placement cell.",0,genuine_job_offer,curated_synthetic_v1,en
+"Our company never asks candidates to pay a security deposit or training fee. Confirm your interview directly on our careers site.",0,interview_invitation,curated_synthetic_v1,en
+"Hi, could you share the updated budget spreadsheet before the finance review tomorrow morning?",0,legitimate_business,curated_synthetic_v1,en
+"Congratulations on clearing the aptitude test. Your technical interview with the backend lead is scheduled for Wednesday.",0,interview_invitation,curated_synthetic_v1,en
+"Your reimbursement request for travel expenses has been approved by the finance team.",0,legitimate_business,curated_synthetic_v1,en
+"Thank you for attending our campus talk. Slides are now available on the official department website.",0,legitimate_business,curated_synthetic_v1,en
+"Please confirm your attendance for the new hire orientation scheduled next Monday at 9:30 AM.",0,genuine_job_offer,curated_synthetic_v1,en
+"Reminder: submit your mid-semester feedback form through the university LMS before midnight.",0,legitimate_business,curated_synthetic_v1,en
+"Your official offer package includes health insurance and relocation support. Contact HR through our corporate email for details.",0,genuine_job_offer,curated_synthetic_v1,en
+"Thanks for sending your portfolio. The design team would like to invite you to an interview next Friday.",0,interview_invitation,curated_synthetic_v1,en
+"Your password was NOT requested to be changed; ignore any external emails asking for login credentials.",0,legitimate_business,curated_synthetic_v1,en
+"All onboarding forms are hosted on our official HR portal. Never transfer money to any personal UPI account.",0,genuine_job_offer,curated_synthetic_v1,en
+"Here is the confirmed project kickoff meeting invite for Monday morning.",0,legitimate_business,curated_synthetic_v1,en
+"Congratulations! Direct selection without interview. Pay registration fee Rs. 1500 via UPI hr.jobs@okaxis to confirm your job offer.",1,fake_job_offer,curated_synthetic_v1,en
+"Selected directly without any interview! Pay joining fee Rs. 3500 within 24 hours to receive your appointment letter.",1,fake_job_offer,curated_synthetic_v1,en
+"Guaranteed job offer with no experience needed! Earn Rs 50000 per month from home. Pay security deposit now.",1,fake_job_offer,curated_synthetic_v1,en
+"Offer expires today! Transfer refundable deposit Rs. 5000 for laptop dispatch before joining date.",1,fake_job_offer,curated_synthetic_v1,en
+"Direct hiring by top MNC HR! No interview required. Pay processing fee Rs. 2000 to unlock your official offer letter.",1,fake_job_offer,curated_synthetic_v1,en
+"URGENT recruitment alert: contact our recruiter exclusively on WhatsApp and pay training fee Rs. 3000 to join.",1,recruitment_scam,curated_synthetic_v1,en
+"You have been selected immediately for a remote data entry role. Earn Rs 4000 per day. Message WhatsApp only.",1,recruitment_scam,curated_synthetic_v1,en
+"Fake campus drive notice: pay internship application fee Rs. 1200 immediately and send screenshot on WhatsApp.",1,recruitment_scam,curated_synthetic_v1,en
+"Urgent response needed: send Aadhaar number, PAN card number, and processing fee to receive your offer letter.",1,recruitment_scam,curated_synthetic_v1,en
+"Work from home with guaranteed monthly salary and no interview. Pay background check fee Rs. 1800 today.",1,recruitment_scam,curated_synthetic_v1,en
+"Verify your account immediately or access will be suspended. Sign in to verify your password and login credentials.",1,phishing,curated_synthetic_v1,en
+"Security alert: unusual login attempt detected. Click immediately and enter your password and OTP to secure your account.",1,phishing,curated_synthetic_v1,en
+"Your mailbox quota is full. Update your login credentials using this external verification portal within 24 hours.",1,phishing,curated_synthetic_v1,en
+"Immediate action required: share your one-time password and bank login details to complete payroll verification.",1,phishing,curated_synthetic_v1,en
+"Final warning: account will be locked tonight unless you verify your password and upload identity details now.",1,phishing,curated_synthetic_v1,en
+"Your application has been approved. Enroll now in our Online BCA degree programme! Limited seats, discount available, talk to our counselor.",1,misleading_approval_promo,curated_synthetic_v1,en
+"Congratulations your application has been approved! Download brochure for our Online MBA programme and book a free demo today.",1,misleading_approval_promo,curated_synthetic_v1,en
+"Your application is shortlisted. Join our Online MCA degree programme batch starting soon with no-cost EMI and limited seats.",1,misleading_approval_promo,curated_synthetic_v1,en
+"Admission confirmed! Enroll now in our certification course with flat 30% discount and talk to advisor.",1,misleading_approval_promo,curated_synthetic_v1,en
+"Application approved for scholarship! Register today for our Online BTech programme before limited seats close.",1,misleading_approval_promo,curated_synthetic_v1,en
+"Pay certification program fee Rs. 1999 today via UPI to guarantee 100% job placement after our 7-day workshop.",1,course_scam,curated_synthetic_v1,en
+"Limited seats remaining! Pay workshop fee now to confirm your seat and get automatically shortlisted.",1,course_scam,curated_synthetic_v1,en
+"Guaranteed placement after our paid bootcamp! Enroll now and pay course fee Rs. 4999 before midnight.",1,course_scam,curated_synthetic_v1,en
+"Shortlisted for IIT certification workshop! Pay registration fee Rs. 1500 via UPI right away for seat confirmation.",1,course_scam,curated_synthetic_v1,en
+"Online diploma with 100% job guarantee! Pay tuition fee deposit today to lock your batch discount.",1,course_scam,curated_synthetic_v1,en
+"Pay registration charge Rs. 2500 via UPI hr.onboarding@okicici within 12 hours to confirm employment.",1,payment_scam,curated_synthetic_v1,en
+"Wire transfer security deposit Rs. 6000 immediately to receive your company laptop and onboarding kit.",1,payment_scam,curated_synthetic_v1,en
+"Mandatory training fee Rs. 4000 must be paid via gift card or cryptocurrency before joining date.",1,payment_scam,curated_synthetic_v1,en
+"Transfer refundable caution money Rs. 3000 to Paytm UPI careers@paytm and share payment screenshot.",1,payment_scam,curated_synthetic_v1,en
+"Pay laptop dispatch fee Rs. 3500 through personal UPI account onboarding@ybl to activate your offer.",1,payment_scam,curated_synthetic_v1,en
+"Urgent: pay joining charge Rs. 2200 now to secure your seat. Direct selection without interview.",1,payment_scam,curated_synthetic_v1,en
+"Act immediately within 24 hours: pay refundable deposit Rs. 5000 via UPI hr@okhdfcbank for HR verification.",1,payment_scam,curated_synthetic_v1,en
+"Payment via crypto or wire transfer required to unlock your internship stipend account today.",1,payment_scam,curated_synthetic_v1,en
+"Send registration fee Rs. 999 to confirm your placement interview without any assessment.",1,payment_scam,curated_synthetic_v1,en
+"Mandatory background verification fee Rs. 1500 payable via UPI jobs@oksbi before offer release.",1,payment_scam,curated_synthetic_v1,en
+"Your job offer expires tonight! Contact WhatsApp only and pay refundable deposit Rs. 4500.",1,fake_job_offer,curated_synthetic_v1,en
+"No experience needed! Earn Rs 3000 per day part-time. Send bank details and registration fee.",1,recruitment_scam,curated_synthetic_v1,en
+"Suspicious invoice alert: verify your banking password and OTP immediately to stop the transfer.",1,phishing,curated_synthetic_v1,en
+"Your application has been selected! Download our Online BBA brochure and claim limited seat discount today.",1,misleading_approval_promo,curated_synthetic_v1,en
+"Guaranteed interview and job after paying our executive program course fee Rs. 9999 today.",1,course_scam,curated_synthetic_v1,en
+"Pay mandatory onboarding fee Rs. 2800 via UPI recruiter@okaxis within 6 hours to retain your offer.",1,payment_scam,curated_synthetic_v1,en
+"Free workshop turns into guaranteed salary job! Pay registration fee Rs. 1499 immediately.",1,course_scam,curated_synthetic_v1,en
+"Direct selection without interview for international remote role. Transfer visa processing fee now.",1,fake_job_offer,curated_synthetic_v1,en
+"Your corporate email password expires today. Click here immediately to keep your account active.",1,phishing,curated_synthetic_v1,en
+"Application approved: enroll now in our upskill online degree programme with flexible EMI and talk to counselor.",1,misleading_approval_promo,curated_synthetic_v1,en

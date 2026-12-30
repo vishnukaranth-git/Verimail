@@ -1,0 +1,1 @@
+"""VeriMail backend application."""

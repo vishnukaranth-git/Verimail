@@ -1,0 +1,36 @@
+{
+  "timeZone": "UTC",
+  "dependencies": {},
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/gmail.addons.execute",
+    "https://www.googleapis.com/auth/gmail.addons.current.message.readonly",
+    "https://www.googleapis.com/auth/script.external_request"
+  ],
+  "urlFetchWhitelist": [
+    "https://your-verimail-api.example.com/"
+  ],
+  "addOns": {
+    "common": {
+      "name": "VeriMail — Verify Before You Trust",
+      "logoUrl": "https://your-verimail-api.example.com/static/verimail-logo.png",
+      "layoutProperties": {
+        "primaryColor": "#1A56DB",
+        "secondaryColor": "#1E40AF"
+      },
+      "homepageTrigger": {
+        "runFunction": "buildHomepageCard",
+        "enabled": true
+      }
+    },
+    "gmail": {
+      "contextualTriggers": [
+        {
+          "unconditional": {},
+          "onTriggerFunction": "buildEmailContextCard"
+        }
+      ]
+    }
+  }
+}

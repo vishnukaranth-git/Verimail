@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VeriMail</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img src="icons/icon48.png" alt="VeriMail logo" class="logo" />
+      <div>
+        <h1>VeriMail</h1>
+        <p class="subtitle">Verify Before You Trust</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <button id="scanTabBtn" type="button" class="btn btn-primary full">
+        Scan Opened Gmail Message
+      </button>
+      <p id="statusDetail" class="hint">
+        Open any email on <strong>mail.google.com</strong> and click the button above (or click
+        <em>Scan with VeriMail</em> next to the subject line).
+      </p>
+    </section>
+
+    <section class="panel">
+      <span class="label">How it works</span>
+      <p class="hint">
+        1. Open an email in Gmail.<br />
+        2. Click <strong>Scan with VeriMail</strong>.<br />
+        3. Review sender, link, and threat insights in the sidebar.
+      </p>
+    </section>
+
+    <footer class="footer">
+      Privacy-first: VeriMail only analyses the opened email when you click Scan.
+      It never reads your full mailbox, modifies emails, or deletes messages automatically.
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
