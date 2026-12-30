@@ -8,7 +8,7 @@
 const API_BASE = "http://127.0.0.1:8000";
 const POLL_INTERVAL_MS = 1000;
 const MAX_POLL_ATTEMPTS = 3;
-const REQUEST_TIMEOUT_MS = 10000;
+const REQUEST_TIMEOUT_MS = 35000;
 
 async function fetchWithTimeout(url, options = {}, timeoutMs = REQUEST_TIMEOUT_MS) {
   const controller = new AbortController();

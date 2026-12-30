@@ -59,6 +59,31 @@
 
   let isScanning = false;
 
+  function createShieldSvg(size, strokeColor, fillColor) {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("width", String(size));
+    svg.setAttribute("height", String(size));
+    svg.setAttribute("aria-hidden", "true");
+    const shield = document.createElementNS(ns, "path");
+    shield.setAttribute("d", "M12 2L4 5.5v6.2C4 16.9 7.4 20.9 12 22c4.6-1.1 8-5.1 8-10.3V5.5L12 2z");
+    shield.setAttribute("fill", fillColor);
+    shield.setAttribute("stroke", strokeColor);
+    shield.setAttribute("stroke-width", "1.8");
+    shield.setAttribute("stroke-linejoin", "round");
+    const check = document.createElementNS(ns, "path");
+    check.setAttribute("d", "M8.3 12.2l2.5 2.5 5-5.2");
+    check.setAttribute("fill", "none");
+    check.setAttribute("stroke", strokeColor);
+    check.setAttribute("stroke-width", "2");
+    check.setAttribute("stroke-linecap", "round");
+    check.setAttribute("stroke-linejoin", "round");
+    svg.appendChild(shield);
+    svg.appendChild(check);
+    return svg;
+  }
+
   function el(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -221,10 +246,7 @@
     const hud = el("div", "vm-hud-panel");
     const top = el("div", "vm-hud-top");
     const shield = el("div", "vm-hud-shield");
-    const logo = document.createElement("img");
-    logo.src = ICON_URL;
-    logo.alt = "VeriMail";
-    shield.appendChild(logo);
+    shield.appendChild(createShieldSvg(26, "#00e6a0", "#101817"));
     const tWrap = el("div");
     tWrap.appendChild(el("div", "vm-hud-title", "VERIMAIL SECURITY ENGINE"));
     const hudSub = el("div", "vm-hud-sub", "WAITING FOR SCAN WORKER...");
@@ -426,10 +448,7 @@
     const header = el("div", "vm-drawer-header");
     const brand = el("div", "vm-brand");
     const logoBox = el("div", "vm-logo-box");
-    const logo = document.createElement("img");
-    logo.src = ICON_URL;
-    logo.alt = "VeriMail";
-    logoBox.appendChild(logo);
+    logoBox.appendChild(createShieldSvg(20, "#00e6a0", "#101817"));
 
     const tWrap = el("div");
     const line = el("div", "vm-brand-line");
@@ -828,10 +847,7 @@
     workspace.setAttribute("aria-label", "Gmail Threat Workspace");
     const brand = el("div", "vm-workspace-brand");
     const shield = el("div", "vm-workspace-shield");
-    const icon = document.createElement("img");
-    icon.src = ICON_URL;
-    icon.alt = "VeriMail shield";
-    shield.appendChild(icon);
+    shield.appendChild(createShieldSvg(22, "#00e6a0", "#101817"));
     brand.appendChild(shield);
     const title = el("div", "vm-workspace-title-wrap");
     title.appendChild(el("div", "vm-workspace-title", "GMAIL THREAT WORKSPACE"));
@@ -850,10 +866,7 @@
 
     const scanButton = el("button", BUTTON_CLASS);
     scanButton.type = "button";
-    const scanIcon = document.createElement("img");
-    scanIcon.src = ICON_URL;
-    scanIcon.alt = "";
-    scanButton.appendChild(scanIcon);
+    scanButton.appendChild(createShieldSvg(15, "#080d0d", "none"));
     scanButton.appendChild(document.createTextNode("Scan with VeriMail"));
     scanButton.addEventListener("click", (evt) => {
       evt.stopPropagation();
