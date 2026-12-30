@@ -2,6 +2,15 @@
 
 AI & cybersecurity email protection integrated directly into **Gmail** via a **Manifest V3 Chrome Extension** and a **FastAPI** backend.
 
+## Install in 30 Seconds (Free — No Setup Needed!)
+1. **[Download `verimail-chrome-webstore.zip`](https://github.com/vishnukaranth-git/Verimail/raw/main/release/verimail-chrome-webstore.zip)** and unzip it into a folder on your computer.
+2. Open Chrome and go to **`chrome://extensions/`**.
+3. Turn **ON** **Developer mode** (top-right toggle).
+4. Click **Load unpacked** (top-left) and select the unzipped folder.
+5. Open **`https://mail.google.com/`**, open any email, and click **Scan with VeriMail**!
+
+*(Connects automatically to the live VeriMail backend — no backend or Python installation required for users.)*
+
 ## Features
 - **Gmail Chrome Extension (`extension/`)** — futuristic dark neon-green cyber interface with full-viewport laser scanning overlay, animated circular threat gauge, plain-language explanations, grouped URL analysis, multilingual script detection, and confirmation-gated Smart Actions (`Keep Email`, `Report Spam`, `Report Phishing`, `Block Sender`, `Unsubscribe`).
 - **Unified Risk Scoring Engine** — combines ML classification, SPF/DKIM/DMARC alignment, domain intelligence, company & institution impersonation detection, subject–content mismatch detection, URL/phishing analysis, attachment findings, shared scam intelligence, payment requests, and recruiter identity checks.
